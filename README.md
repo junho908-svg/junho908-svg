@@ -1,0 +1,24 @@
+# Junho Jeon
+
+**Head of Planning at Caution Smart Center · Former CEO · YouTube Creator**
+
+I lead planning at **Caution Smart Center Co., Ltd.** and previously served as CEO of **Dawoo Electronics Co., Ltd. (다우전자)**. I’m interested in how practical AI can support the day-to-day work of running a business and producing media.
+
+## What I’m working on
+
+- **Operations** — I develop workflows for vehicle intake and delivery, scheduled briefings, and photo review with human verification.
+- **Local AI** — I work with on-device models and AI agents to automate repeatable tasks and make their results easier to verify. [AI Dev Director](https://github.com/junho908-svg/ai-dev-director)
+- **Media production** — I run four YouTube channels and use AI-assisted tools for scripting, subtitles, and editing.
+
+## YouTube channels
+
+| Channel | What you’ll find |
+| --- | --- |
+| [Wisdom of the Word · 말씀의지혜](https://www.youtube.com/channel/UCXmdxQf-6a7u2K3RefaPmww) | Bible readings, Christian devotionals, and prayer |
+| [Health Nurim Life · 건강누림라이프](https://www.youtube.com/channel/UC-jzhxduX8u7qKAt9IAYBsA) | Practical health information and everyday habits for older adults |
+| [Caution Smart Center · 코션스마트센터](https://www.youtube.com/channel/UCFo2bwyV04T6VZugIOP7K3Q) | A look inside automotive restoration, refinishing, and detailing |
+| [Jeonghyo AI Cellife · 정효 AI Cellife](https://www.youtube.com/@younjung-cellife) | Educational videos and stories created with AI-assisted production |
+
+## Faith and ministry training
+
+Completed **InterCP International’s Pastoral Training Program**, 38th cohort.
