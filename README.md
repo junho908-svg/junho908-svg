@@ -2,7 +2,11 @@
 
 **Head of Planning at Caution Smart Center · Former CEO · YouTube Creator**
 
-I lead planning at **Caution Smart Center Co., Ltd.** and previously served as CEO of **Dawoo Electronics Co., Ltd. (다우전자)**. I’m interested in how practical AI can support the day-to-day work of running a business and producing media.
+I lead planning at **Caution Smart Center Co., Ltd.** and previously served as CEO of **Dawoo Electronics Co., Ltd.**. I’m interested in how practical AI can support the day-to-day work of running a business and producing media.
+
+## Additional work experience
+
+- **Nowon Tax Office (노원세무서)** — Field verifier for non-tax revenue arrears (국세외수입 체납 실태확인원). Appointment period: July–December 2026.
 
 ## What I’m working on
 
@@ -19,6 +23,10 @@ I lead planning at **Caution Smart Center Co., Ltd.** and previously served as C
 | [Caution Smart Center · 코션스마트센터](https://www.youtube.com/channel/UCFo2bwyV04T6VZugIOP7K3Q) | A look inside automotive restoration, refinishing, and detailing |
 | [Jeonghyo AI Cellife · 정효 AI Cellife](https://www.youtube.com/@younjung-cellife) | Educational videos and stories created with AI-assisted production |
 
+## Education and training
+
+- **The Dong-A Ilbo · K-Digital Training** — Completed the Media Frontier Generative AI Master Class (Content Platform Development), January–June 2026. For the capstone, I planned game content and implemented features for an AI-powered content repurposing platform (One Source Multi Use), using FastAPI, the OpenAI API, and Figma.
+
 ## Faith and ministry training
 
-Completed **InterCP International’s Pastoral Training Program**, 38th cohort.
+- **InterCP International** — Completed the 38th Pastoral Vision School (목회자비전스쿨), December 2025.
