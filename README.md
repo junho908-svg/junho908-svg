@@ -28,6 +28,11 @@ I lead planning at **Caution Smart Center Co., Ltd.** and previously served as C
 | [Caution Smart Center · 코션스마트센터](https://www.youtube.com/channel/UCFo2bwyV04T6VZugIOP7K3Q) | A look inside automotive restoration, refinishing, and detailing |
 | [Jeonghyo AI Cellife · 정효 AI Cellife](https://www.youtube.com/@younjung-cellife) | Educational videos and stories created with AI-assisted production |
 
+## Website and social channel management
+
+- **Wisdom of the Word · 말씀의지혜** — Website and social channel administrator (관리자). [Website](https://wisdomofwords.co.kr/) · [Instagram](https://www.instagram.com/wisdomofwords.kr/) · [TikTok](https://www.tiktok.com/@ai38310)
+- **Caution Smart Center · 코션스마트센터** — Website and social channel administrator (관리자). [Website](https://www.cautionsmartcenter.com/) · [Instagram](https://www.instagram.com/cautionsmartcenter_official/) · [TikTok](https://www.tiktok.com/@cautionsmartcenter) · [Naver Clip](https://clip.naver.com/@cautionsmartcenter) · [Facebook (page post)](https://www.facebook.com/61578702769006/posts/122119931211290064)
+
 ## Education and training
 
 - **The Dong-A Ilbo · K-Digital Training** — Completed the Media Frontier Generative AI Master Class (Content Platform Development), January–June 2026. For the capstone, I planned game content and implemented features for an AI-powered content repurposing platform (One Source Multi Use), using FastAPI, the OpenAI API, and Figma.
