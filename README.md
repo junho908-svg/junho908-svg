@@ -31,7 +31,7 @@ I lead planning at **Caution Smart Center Co., Ltd.** and previously served as C
 ## Website and social channel management
 
 - **Wisdom of the Word · 말씀의지혜** — Website and social channel administrator (관리자). [Website](https://wisdomofwords.co.kr/) · [Instagram](https://www.instagram.com/wisdomofwords.kr/) · [TikTok](https://www.tiktok.com/@ai38310)
-- **Caution Smart Center · 코션스마트센터** — Website and social channel administrator (관리자). [Website](https://www.cautionsmartcenter.com/) · [Instagram](https://www.instagram.com/cautionsmartcenter_official/) · [TikTok](https://www.tiktok.com/@cautionsmartcenter) · [Naver Clip](https://clip.naver.com/@cautionsmartcenter) · [Facebook (page post)](https://www.facebook.com/61578702769006/posts/122119931211290064)
+- **Caution Smart Center · 코션스마트센터** — Website and social channel administrator (관리자). [Website](https://www.cautionsmartcenter.com/) · [Instagram](https://www.instagram.com/cautionsmartcenter_official/) · [TikTok](https://www.tiktok.com/@cautionsmartcenter) · [Naver Clip](https://clip.naver.com/@cautionsmartcenter) · [Facebook](https://www.facebook.com/cautionsmartcenter.official/)
 
 ## Education and training
 
