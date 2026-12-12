@@ -14,6 +14,11 @@ I lead planning at **Caution Smart Center Co., Ltd.** and previously served as C
 - **Local AI** — I work with on-device models and AI agents to automate repeatable tasks and make their results easier to verify. [AI Dev Director](https://github.com/junho908-svg/ai-dev-director)
 - **Media production** — I run four YouTube channels and use AI-assisted tools for scripting, subtitles, and editing.
 
+## AI research and models
+
+- **CONNECT AI LAB** — Listed as a **co-researcher** (Jun Ho Jeon) in *Poor Voters, Good Judges: How to Connect Independently Trained Reinforcement-Learning Agents*, a short paper accepted for poster presentation at [ICAART 2027](https://icaart.scitevents.org/).
+- **Logomong v5** — I published a [Qwen3.5-0.8B LoRA adapter on Hugging Face](https://huggingface.co/junho908/connectailab-rl-logomong-v5) for business decision-making in the [CONNECT TYCOON simulator](https://github.com/wonseokjung/connect-tycoon).
+
 ## YouTube channels
 
 | Channel | What you’ll find |
