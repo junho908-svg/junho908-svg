@@ -16,8 +16,11 @@ I lead planning at **Caution Smart Center Co., Ltd.** and previously served as C
 
 ## AI research and models
 
+[Featured AI Models · Hugging Face](https://huggingface.co/collections/junho908/featured-ai-models-ai)
+
 - **CONNECT AI LAB** — Listed as a **co-researcher** (Jun Ho Jeon) in *Poor Voters, Good Judges: How to Connect Independently Trained Reinforcement-Learning Agents*, a short paper accepted for poster presentation at [ICAART 2027](https://icaart.scitevents.org/).
-- **Logomong v5** — I published a [Qwen3.5-0.8B LoRA adapter on Hugging Face](https://huggingface.co/junho908/connectailab-rl-logomong-v5) for business decision-making in the [CONNECT TYCOON simulator](https://github.com/wonseokjung/connect-tycoon).
+- **[Logomong v5](https://huggingface.co/junho908/connectailab-rl-logomong-v5)** — I published a Qwen3.5-0.8B LoRA adapter for business decision-making in the [CONNECT TYCOON simulator](https://github.com/wonseokjung/connect-tycoon).
+- **[Caution Smart Assistant v1](https://huggingface.co/junho908/caution-smart-assistant-v1)** — An AI assistant model for automotive service workflows.
 
 ## YouTube channels
 
